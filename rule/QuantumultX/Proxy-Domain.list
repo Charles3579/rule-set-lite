@@ -1,5 +1,5 @@
-# UPDATED: 2026-12-04 03:48:25
-# TOTAL: 4642
+# UPDATED: 2026-12-05 09:11:35
+# TOTAL: 4645
 HOST-SUFFIX,000webhost.com,Proxy-Domain
 HOST-SUFFIX,0rz.tw,Proxy-Domain
 HOST-SUFFIX,1-apple.com.tw,Proxy-Domain
@@ -3202,6 +3202,7 @@ HOST-SUFFIX,putty.org,Proxy-Domain
 HOST-SUFFIX,pximg.net,Proxy-Domain
 HOST-SUFFIX,python.com.tw,Proxy-Domain
 HOST-SUFFIX,qbittorrent.org,Proxy-Domain
+HOST-SUFFIX,qgcmz.com,Proxy-Domain
 HOST-SUFFIX,qgirl.com.tw,Proxy-Domain
 HOST-SUFFIX,qi-gong.me,Proxy-Domain
 HOST-SUFFIX,qianbai.tw,Proxy-Domain
@@ -4240,6 +4241,7 @@ HOST-SUFFIX,vultryhw.com,Proxy-Domain
 HOST-SUFFIX,w-pool.com,Proxy-Domain
 HOST-SUFFIX,w3s.link,Proxy-Domain
 HOST-SUFFIX,waffle1999.com,Proxy-Domain
+HOST-SUFFIX,waifulabs.com,Proxy-Domain
 HOST-SUFFIX,wainao.me,Proxy-Domain
 HOST-SUFFIX,walletconnect.com,Proxy-Domain
 HOST-SUFFIX,walletconnect.org,Proxy-Domain
@@ -4480,6 +4482,7 @@ HOST-SUFFIX,xn--ngstr-lra8j.com,Proxy-Domain
 HOST-SUFFIX,xn--noss43i.com,Proxy-Domain
 HOST-SUFFIX,xn--oiq.cc,Proxy-Domain
 HOST-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c,Proxy-Domain
+HOST-SUFFIX,xn--tiq30f9x7a5ym3tz.com,Proxy-Domain
 HOST-SUFFIX,xn--u2u927b.com,Proxy-Domain
 HOST-SUFFIX,xn--vuqv2cf7wzyig79c.com,Proxy-Domain
 HOST-SUFFIX,xnpool.com,Proxy-Domain

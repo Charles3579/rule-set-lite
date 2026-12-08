@@ -1,5 +1,5 @@
-# UPDATED: 2026-12-07 08:30:08
-# TOTAL: 110276
+# UPDATED: 2026-12-08 14:11:45
+# TOTAL: 110284
 HOST-SUFFIX,0.xn--czrs0t,Direct-Domain
 HOST-SUFFIX,0.xn--unup4y,Direct-Domain
 HOST-SUFFIX,0.zone,Direct-Domain
@@ -11914,12 +11914,16 @@ HOST-SUFFIX,appldnld.g.aaplimg.com,Direct-Domain
 HOST-SUFFIX,apple-cloudkit.com,Direct-Domain
 HOST-SUFFIX,apple-corer.com,Direct-Domain
 HOST-SUFFIX,apple-dns.cn,Direct-Domain
+HOST-SUFFIX,apple-dns.com,Direct-Domain
 HOST-SUFFIX,apple-dns.com.cn,Direct-Domain
+HOST-SUFFIX,apple-dns.net,Direct-Domain
 HOST-SUFFIX,apple-livephotoskit.com,Direct-Domain
 HOST-SUFFIX,apple-mapkit.com,Direct-Domain
+HOST-SUFFIX,apple-maps.cn,Direct-Domain
 HOST-SUFFIX,apple.cn,Direct-Domain
 HOST-SUFFIX,apple.com,Direct-Domain
 HOST-SUFFIX,apple.com.cn,Direct-Domain
+HOST-SUFFIX,apple.com.edgekey.net.globalredir.akadns.net,Direct-Domain
 HOST-SUFFIX,apple110.com,Direct-Domain
 HOST-SUFFIX,apple114.com,Direct-Domain
 HOST-SUFFIX,apple17.club,Direct-Domain
@@ -30927,6 +30931,7 @@ HOST-SUFFIX,edengjiang.com,Direct-Domain
 HOST-SUFFIX,edesson.com,Direct-Domain
 HOST-SUFFIX,edge-byted.com,Direct-Domain
 HOST-SUFFIX,edge-cluster-hk-pre.com,Direct-Domain
+HOST-SUFFIX,edge-itunes-apple.com.akadns.net,Direct-Domain
 HOST-SUFFIX,edgeceler.com,Direct-Domain
 HOST-SUFFIX,edgefn.net,Direct-Domain
 HOST-SUFFIX,edgegslb.com,Direct-Domain
@@ -35901,6 +35906,7 @@ HOST-SUFFIX,gbt88.com,Direct-Domain
 HOST-SUFFIX,gbtranswins.com,Direct-Domain
 HOST-SUFFIX,gbvh.com,Direct-Domain
 HOST-SUFFIX,gbw114.com,Direct-Domain
+HOST-SUFFIX,gc-lb.apple.com.akadns.net,Direct-Domain
 HOST-SUFFIX,gc-zb.com,Direct-Domain
 HOST-SUFFIX,gc1616.com,Direct-Domain
 HOST-SUFFIX,gc39.com,Direct-Domain
@@ -62485,6 +62491,7 @@ HOST-SUFFIX,maijiemedia.com,Direct-Domain
 HOST-SUFFIX,maikami.vip,Direct-Domain
 HOST-SUFFIX,maikongjian.com,Direct-Domain
 HOST-SUFFIX,mail.lenovo.com,Direct-Domain
+HOST-SUFFIX,mail.me.com.akadns.net,Direct-Domain
 HOST-SUFFIX,mail163.com,Direct-Domain
 HOST-SUFFIX,maila88.com,Direct-Domain
 HOST-SUFFIX,maileds.com,Direct-Domain
@@ -69773,6 +69780,7 @@ HOST-SUFFIX,orienttumor.com,Direct-Domain
 HOST-SUFFIX,orientzj.com,Direct-Domain
 HOST-SUFFIX,orientzr.com,Direct-Domain
 HOST-SUFFIX,orifound.com,Direct-Domain
+HOST-SUFFIX,origin-apple.com.akadns.net,Direct-Domain
 HOST-SUFFIX,originalimg.com,Direct-Domain
 HOST-SUFFIX,originalkindergarten.com,Direct-Domain
 HOST-SUFFIX,originalstatic.com,Direct-Domain

@@ -1,5 +1,5 @@
-# UPDATED: 2026-12-07 08:30:08
-# TOTAL: 110276
+# UPDATED: 2026-12-08 14:11:45
+# TOTAL: 110284
 DOMAIN-SUFFIX,0.xn--czrs0t
 DOMAIN-SUFFIX,0.xn--unup4y
 DOMAIN-SUFFIX,0.zone
@@ -11914,12 +11914,16 @@ DOMAIN-SUFFIX,appldnld.g.aaplimg.com
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,apple-corer.com
 DOMAIN-SUFFIX,apple-dns.cn
+DOMAIN-SUFFIX,apple-dns.com
 DOMAIN-SUFFIX,apple-dns.com.cn
+DOMAIN-SUFFIX,apple-dns.net
 DOMAIN-SUFFIX,apple-livephotoskit.com
 DOMAIN-SUFFIX,apple-mapkit.com
+DOMAIN-SUFFIX,apple-maps.cn
 DOMAIN-SUFFIX,apple.cn
 DOMAIN-SUFFIX,apple.com
 DOMAIN-SUFFIX,apple.com.cn
+DOMAIN-SUFFIX,apple.com.edgekey.net.globalredir.akadns.net
 DOMAIN-SUFFIX,apple110.com
 DOMAIN-SUFFIX,apple114.com
 DOMAIN-SUFFIX,apple17.club
@@ -30927,6 +30931,7 @@ DOMAIN-SUFFIX,edengjiang.com
 DOMAIN-SUFFIX,edesson.com
 DOMAIN-SUFFIX,edge-byted.com
 DOMAIN-SUFFIX,edge-cluster-hk-pre.com
+DOMAIN-SUFFIX,edge-itunes-apple.com.akadns.net
 DOMAIN-SUFFIX,edgeceler.com
 DOMAIN-SUFFIX,edgefn.net
 DOMAIN-SUFFIX,edgegslb.com
@@ -35901,6 +35906,7 @@ DOMAIN-SUFFIX,gbt88.com
 DOMAIN-SUFFIX,gbtranswins.com
 DOMAIN-SUFFIX,gbvh.com
 DOMAIN-SUFFIX,gbw114.com
+DOMAIN-SUFFIX,gc-lb.apple.com.akadns.net
 DOMAIN-SUFFIX,gc-zb.com
 DOMAIN-SUFFIX,gc1616.com
 DOMAIN-SUFFIX,gc39.com
@@ -62485,6 +62491,7 @@ DOMAIN-SUFFIX,maijiemedia.com
 DOMAIN-SUFFIX,maikami.vip
 DOMAIN-SUFFIX,maikongjian.com
 DOMAIN-SUFFIX,mail.lenovo.com
+DOMAIN-SUFFIX,mail.me.com.akadns.net
 DOMAIN-SUFFIX,mail163.com
 DOMAIN-SUFFIX,maila88.com
 DOMAIN-SUFFIX,maileds.com
@@ -69773,6 +69780,7 @@ DOMAIN-SUFFIX,orienttumor.com
 DOMAIN-SUFFIX,orientzj.com
 DOMAIN-SUFFIX,orientzr.com
 DOMAIN-SUFFIX,orifound.com
+DOMAIN-SUFFIX,origin-apple.com.akadns.net
 DOMAIN-SUFFIX,originalimg.com
 DOMAIN-SUFFIX,originalkindergarten.com
 DOMAIN-SUFFIX,originalstatic.com

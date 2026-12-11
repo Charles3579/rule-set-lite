@@ -1,5 +1,5 @@
-# UPDATED: 2026-12-10 15:48:31
-# TOTAL: 1301
+# UPDATED: 2026-12-11 17:20:49
+# TOTAL: 1307
 IP-CIDR6,2001:250::/30,no-resolve
 IP-CIDR6,2001:254::/33,no-resolve
 IP-CIDR6,2001:255::/32,no-resolve
@@ -1155,7 +1155,12 @@ IP-CIDR6,240a:a00e::/48,no-resolve
 IP-CIDR6,240a:a00e:100::/40,no-resolve
 IP-CIDR6,240a:a00f::/32,no-resolve
 IP-CIDR6,240a:a010::/28,no-resolve
-IP-CIDR6,240a:a020::/29,no-resolve
+IP-CIDR6,240a:a020::/30,no-resolve
+IP-CIDR6,240a:a024::/31,no-resolve
+IP-CIDR6,240a:a026::/32,no-resolve
+IP-CIDR6,240a:a027:1::/48,no-resolve
+IP-CIDR6,240a:a027:2::/47,no-resolve
+IP-CIDR6,240a:a027:190::/48,no-resolve
 IP-CIDR6,240a:a031::/32,no-resolve
 IP-CIDR6,240a:a032::/31,no-resolve
 IP-CIDR6,240a:a034::/30,no-resolve
@@ -1236,8 +1241,9 @@ IP-CIDR6,2620:149:a40::/46,no-resolve
 IP-CIDR6,2a01:b740:984:100::12/128,no-resolve
 IP-CIDR6,2a01:b740:984:100::1a/128,no-resolve
 IP-CIDR6,2a01:b740:984:100::2:1/128,no-resolve
-IP-CIDR6,2a01:b740:984:100::2:2/127,no-resolve
-IP-CIDR6,2a01:b740:984:100::2:7/128,no-resolve
+IP-CIDR6,2a01:b740:984:100::2:2/128,no-resolve
+IP-CIDR6,2a01:b740:984:100::2:5/128,no-resolve
+IP-CIDR6,2a01:b740:984:100::2:6/128,no-resolve
 IP-CIDR6,2a01:b740:a41::/48,no-resolve
 IP-CIDR6,2a04:3e00::/48,no-resolve
 IP-CIDR6,2a04:3e00:2::/47,no-resolve

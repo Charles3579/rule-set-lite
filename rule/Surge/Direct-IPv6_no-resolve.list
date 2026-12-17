@@ -1,5 +1,5 @@
-# UPDATED: 2026-12-16 16:45:15
-# TOTAL: 1398
+# UPDATED: 2026-12-17 08:28:51
+# TOTAL: 1400
 IP-CIDR6,2001:250::/30,no-resolve
 IP-CIDR6,2001:254::/33,no-resolve
 IP-CIDR6,2001:255::/32,no-resolve
@@ -63,6 +63,7 @@ IP-CIDR6,2400:8200::/32,no-resolve
 IP-CIDR6,2400:8907::2000:2fff:fea7:57f4/128,no-resolve
 IP-CIDR6,2400:8907::2000:ccff:fe1f:80da/128,no-resolve
 IP-CIDR6,2400:8907::2000:ceff:fe8d:4f4e/128,no-resolve
+IP-CIDR6,2400:89c0:1013::/48,no-resolve
 IP-CIDR6,2400:89c0:1050::/46,no-resolve
 IP-CIDR6,2400:89c0:1130::/44,no-resolve
 IP-CIDR6,2400:89c0:1150::/48,no-resolve
@@ -109,6 +110,7 @@ IP-CIDR6,2400:a860:1::/48,no-resolve
 IP-CIDR6,2400:a860:2::/47,no-resolve
 IP-CIDR6,2400:a860:4::/46,no-resolve
 IP-CIDR6,2400:a860:8::/47,no-resolve
+IP-CIDR6,2400:a860:a::/48,no-resolve
 IP-CIDR6,2400:a980::/29,no-resolve
 IP-CIDR6,2400:ae00:1981::/48,no-resolve
 IP-CIDR6,2400:b200::/32,no-resolve

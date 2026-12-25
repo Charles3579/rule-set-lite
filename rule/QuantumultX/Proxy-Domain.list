@@ -1,5 +1,5 @@
-# UPDATED: 2026-12-25 07:09:53
-# TOTAL: 4651
+# UPDATED: 2026-12-26 07:07:46
+# TOTAL: 4655
 HOST-SUFFIX,000webhost.com,Proxy-Domain
 HOST-SUFFIX,0rz.tw,Proxy-Domain
 HOST-SUFFIX,1-apple.com.tw,Proxy-Domain
@@ -1578,6 +1578,7 @@ HOST-SUFFIX,gizlen.net,Proxy-Domain
 HOST-SUFFIX,gjczz.com,Proxy-Domain
 HOST-SUFFIX,glarity.app,Proxy-Domain
 HOST-SUFFIX,glass8.eu,Proxy-Domain
+HOST-SUFFIX,gle,Proxy-Domain
 HOST-SUFFIX,global.bing.com,Proxy-Domain
 HOST-SUFFIX,global.market.xiaomi.com,Proxy-Domain
 HOST-SUFFIX,global.ssl.fastly.net,Proxy-Domain
@@ -1620,6 +1621,8 @@ HOST-SUFFIX,goodnewsnetwork.org,Proxy-Domain
 HOST-SUFFIX,goodreaders.com,Proxy-Domain
 HOST-SUFFIX,goodreads.com,Proxy-Domain
 HOST-SUFFIX,goofind.com,Proxy-Domain
+HOST-SUFFIX,goog,Proxy-Domain
+HOST-SUFFIX,google,Proxy-Domain
 HOST-SUFFIX,google.ac,Proxy-Domain
 HOST-SUFFIX,google.ad,Proxy-Domain
 HOST-SUFFIX,google.ae,Proxy-Domain
@@ -4300,6 +4303,7 @@ HOST-SUFFIX,weights.com,Proxy-Domain
 HOST-SUFFIX,weijingsheng.org,Proxy-Domain
 HOST-SUFFIX,weiming.info,Proxy-Domain
 HOST-SUFFIX,weisuo.ws,Proxy-Domain
+HOST-SUFFIX,welib.gl,Proxy-Domain
 HOST-SUFFIX,welt.de,Proxy-Domain
 HOST-SUFFIX,wemigrate.org,Proxy-Domain
 HOST-SUFFIX,wengewang.org,Proxy-Domain

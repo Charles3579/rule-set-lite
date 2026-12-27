@@ -1,5 +1,5 @@
-# UPDATED: 2026-12-27 06:14:39
-# TOTAL: 4655
+# UPDATED: 2026-12-28 06:33:26
+# TOTAL: 4695
 HOST-SUFFIX,000webhost.com,Proxy-Domain
 HOST-SUFFIX,0rz.tw,Proxy-Domain
 HOST-SUFFIX,1-apple.com.tw,Proxy-Domain
@@ -212,6 +212,7 @@ HOST-SUFFIX,aniscartujo.com,Proxy-Domain
 HOST-SUFFIX,annas-archive.gd,Proxy-Domain
 HOST-SUFFIX,annas-archive.gl,Proxy-Domain
 HOST-SUFFIX,annas-archive.pk,Proxy-Domain
+HOST-SUFFIX,anntw.com,Proxy-Domain
 HOST-SUFFIX,anobii.com,Proxy-Domain
 HOST-SUFFIX,anonfiles.com,Proxy-Domain
 HOST-SUFFIX,anonymouse.org,Proxy-Domain
@@ -303,6 +304,7 @@ HOST-SUFFIX,asianfanfics.com,Proxy-Domain
 HOST-SUFFIX,asiansexdiary.com,Proxy-Domain
 HOST-SUFFIX,asiaone.com,Proxy-Domain
 HOST-SUFFIX,asiasociety.org,Proxy-Domain
+HOST-SUFFIX,asiatimes.com,Proxy-Domain
 HOST-SUFFIX,ask.com,Proxy-Domain
 HOST-SUFFIX,askstudent.com,Proxy-Domain
 HOST-SUFFIX,askynz.net,Proxy-Domain
@@ -626,10 +628,12 @@ HOST-SUFFIX,bullog.org,Proxy-Domain
 HOST-SUFFIX,bullogger.com,Proxy-Domain
 HOST-SUFFIX,bumingbai.net,Proxy-Domain
 HOST-SUFFIX,bunbunhk.com,Proxy-Domain
+HOST-SUFFIX,bunshun.jp,Proxy-Domain
 HOST-SUFFIX,busayari.com,Proxy-Domain
 HOST-SUFFIX,business-humanrights.org,Proxy-Domain
 HOST-SUFFIX,business.page,Proxy-Domain
 HOST-SUFFIX,businessinsider.com,Proxy-Domain
+HOST-SUFFIX,businessinsider.jp,Proxy-Domain
 HOST-SUFFIX,businesstoday.com.tw,Proxy-Domain
 HOST-SUFFIX,busu.org,Proxy-Domain
 HOST-SUFFIX,buygpt.pro,Proxy-Domain
@@ -716,6 +720,7 @@ HOST-SUFFIX,cdn.seatguru.com,Proxy-Domain
 HOST-SUFFIX,cdn.softlayer.net,Proxy-Domain
 HOST-SUFFIX,cdn.statically.io,Proxy-Domain
 HOST-SUFFIX,cdninstagram.com,Proxy-Domain
+HOST-SUFFIX,cdns.com.tw,Proxy-Domain
 HOST-SUFFIX,cdp1998.org,Proxy-Domain
 HOST-SUFFIX,cdp2006.org,Proxy-Domain
 HOST-SUFFIX,cdpeu.org,Proxy-Domain
@@ -757,6 +762,8 @@ HOST-SUFFIX,chenpokongvip.com,Proxy-Domain
 HOST-SUFFIX,chenshan20042005.wordpress.com,Proxy-Domain
 HOST-SUFFIX,cherrysave.com,Proxy-Domain
 HOST-SUFFIX,chhongbi.org,Proxy-Domain
+HOST-SUFFIX,chiangraitimes.com,Proxy-Domain
+HOST-SUFFIX,chibanippo.co.jp,Proxy-Domain
 HOST-SUFFIX,chii.in,Proxy-Domain
 HOST-SUFFIX,china-mmm.net,Proxy-Domain
 HOST-SUFFIX,china-review.com.ua,Proxy-Domain
@@ -814,6 +821,7 @@ HOST-SUFFIX,chromecast.com,Proxy-Domain
 HOST-SUFFIX,chromeexperiments.com,Proxy-Domain
 HOST-SUFFIX,chromestatus.com,Proxy-Domain
 HOST-SUFFIX,cht.com.tw,Proxy-Domain
+HOST-SUFFIX,chugoku-np.co.jp,Proxy-Domain
 HOST-SUFFIX,churros.cloud,Proxy-Domain
 HOST-SUFFIX,ci-en.jp,Proxy-Domain
 HOST-SUFFIX,cia.gov,Proxy-Domain
@@ -873,6 +881,7 @@ HOST-SUFFIX,cna.com.tw,Proxy-Domain
 HOST-SUFFIX,cnbbnews.wordpress.com,Proxy-Domain
 HOST-SUFFIX,cnbeta.com.tw,Proxy-Domain
 HOST-SUFFIX,cnd.org,Proxy-Domain
+HOST-SUFFIX,cnews.com.tw,Proxy-Domain
 HOST-SUFFIX,cnfaster.com,Proxy-Domain
 HOST-SUFFIX,cnnews.chosun.com,Proxy-Domain
 HOST-SUFFIX,cnpolitics.org,Proxy-Domain
@@ -1048,6 +1057,7 @@ HOST-SUFFIX,devio.us,Proxy-Domain
 HOST-SUFFIX,devpn.com,Proxy-Domain
 HOST-SUFFIX,devv.ai,Proxy-Domain
 HOST-SUFFIX,dh.net,Proxy-Domain
+HOST-SUFFIX,diamond.jp,Proxy-Domain
 HOST-SUFFIX,diaoyuislands.org,Proxy-Domain
 HOST-SUFFIX,digiland.tw,Proxy-Domain
 HOST-SUFFIX,digisfera.com,Proxy-Domain
@@ -1583,6 +1593,7 @@ HOST-SUFFIX,global.bing.com,Proxy-Domain
 HOST-SUFFIX,global.market.xiaomi.com,Proxy-Domain
 HOST-SUFFIX,global.ssl.fastly.net,Proxy-Domain
 HOST-SUFFIX,globaljihad.net,Proxy-Domain
+HOST-SUFFIX,globalnewstv.com.tw,Proxy-Domain
 HOST-SUFFIX,globalrescue.net,Proxy-Domain
 HOST-SUFFIX,globalvoices.org,Proxy-Domain
 HOST-SUFFIX,globalvoicesonline.org,Proxy-Domain
@@ -1897,6 +1908,7 @@ HOST-SUFFIX,guaguass.com,Proxy-Domain
 HOST-SUFFIX,guangming.com.my,Proxy-Domain
 HOST-SUFFIX,guishan.org,Proxy-Domain
 HOST-SUFFIX,gumroad.com,Proxy-Domain
+HOST-SUFFIX,gunosy.com,Proxy-Domain
 HOST-SUFFIX,gunsamerica.com,Proxy-Domain
 HOST-SUFFIX,gutteruncensored.com,Proxy-Domain
 HOST-SUFFIX,gvlib.com,Proxy-Domain
@@ -2006,6 +2018,7 @@ HOST-SUFFIX,hmvdigital.ca,Proxy-Domain
 HOST-SUFFIX,hmvdigital.com,Proxy-Domain
 HOST-SUFFIX,hnjhj.com,Proxy-Domain
 HOST-SUFFIX,hojemacau.com.mo,Proxy-Domain
+HOST-SUFFIX,hokkaido-np.co.jp,Proxy-Domain
 HOST-SUFFIX,hola.com,Proxy-Domain
 HOST-SUFFIX,hola.org,Proxy-Domain
 HOST-SUFFIX,hole.thu.monster,Proxy-Domain
@@ -2088,6 +2101,7 @@ HOST-SUFFIX,hyperbeam.com,Proxy-Domain
 HOST-SUFFIX,hyperrate.com,Proxy-Domain
 HOST-SUFFIX,hypothes.is,Proxy-Domain
 HOST-SUFFIX,hytron.io,Proxy-Domain
+HOST-SUFFIX,i-meihua.com,Proxy-Domain
 HOST-SUFFIX,i-scmp.com,Proxy-Domain
 HOST-SUFFIX,i.111666.best,Proxy-Domain
 HOST-SUFFIX,i.lithium.com,Proxy-Domain
@@ -2236,6 +2250,7 @@ HOST-SUFFIX,iwara.tv,Proxy-Domain
 HOST-SUFFIX,ixquick.com,Proxy-Domain
 HOST-SUFFIX,iyouport.com,Proxy-Domain
 HOST-SUFFIX,iyouport.org,Proxy-Domain
+HOST-SUFFIX,j-cast.com,Proxy-Domain
 HOST-SUFFIX,j.mp,Proxy-Domain
 HOST-SUFFIX,jable.tv,Proxy-Domain
 HOST-SUFFIX,jamestown.org,Proxy-Domain
@@ -2257,6 +2272,7 @@ HOST-SUFFIX,javhuge.com,Proxy-Domain
 HOST-SUFFIX,javlibrary.com,Proxy-Domain
 HOST-SUFFIX,javmobile.net,Proxy-Domain
 HOST-SUFFIX,javseen.com,Proxy-Domain
+HOST-SUFFIX,jbpress.ismedia.jp,Proxy-Domain
 HOST-SUFFIX,jcpenney.com,Proxy-Domain
 HOST-SUFFIX,jex.com,Proxy-Domain
 HOST-SUFFIX,jgoodies.com,Proxy-Domain
@@ -2303,6 +2319,7 @@ HOST-SUFFIX,kagyuoffice.org,Proxy-Domain
 HOST-SUFFIX,kagyuoffice.org.tw,Proxy-Domain
 HOST-SUFFIX,kakao.com,Proxy-Domain
 HOST-SUFFIX,kanald.com.tr,Proxy-Domain
+HOST-SUFFIX,kanaloco.jp,Proxy-Domain
 HOST-SUFFIX,kannewyork.com,Proxy-Domain
 HOST-SUFFIX,kanshifang.com,Proxy-Domain
 HOST-SUFFIX,kantie.org,Proxy-Domain
@@ -2342,6 +2359,7 @@ HOST-SUFFIX,kk-whys.co.jp,Proxy-Domain
 HOST-SUFFIX,kkbox.com,Proxy-Domain
 HOST-SUFFIX,kknews.cc,Proxy-Domain
 HOST-SUFFIX,knowyourmeme.com,Proxy-Domain
+HOST-SUFFIX,kobe-np.co.jp,Proxy-Domain
 HOST-SUFFIX,kobo.com,Proxy-Domain
 HOST-SUFFIX,kobobooks.com,Proxy-Domain
 HOST-SUFFIX,kompozer.net,Proxy-Domain
@@ -2364,6 +2382,7 @@ HOST-SUFFIX,kuxueyun.com,Proxy-Domain
 HOST-SUFFIX,kwcg.ca,Proxy-Domain
 HOST-SUFFIX,kwongwah.com.my,Proxy-Domain
 HOST-SUFFIX,kxsw.life,Proxy-Domain
+HOST-SUFFIX,kyoto-np.co.jp,Proxy-Domain
 HOST-SUFFIX,kzaobao.com,Proxy-Domain
 HOST-SUFFIX,kzeng.info,Proxy-Domain
 HOST-SUFFIX,lab.skk.moe,Proxy-Domain
@@ -2514,6 +2533,7 @@ HOST-SUFFIX,madrau.com,Proxy-Domain
 HOST-SUFFIX,madthumbs.com,Proxy-Domain
 HOST-SUFFIX,mahjongsoul.com,Proxy-Domain
 HOST-SUFFIX,main-ecnpaper-economist.content.pugpig.com,Proxy-Domain
+HOST-SUFFIX,mainichi.jp,Proxy-Domain
 HOST-SUFFIX,maiplus.com,Proxy-Domain
 HOST-SUFFIX,makemymood.com,Proxy-Domain
 HOST-SUFFIX,mandiant.com,Proxy-Domain
@@ -2788,7 +2808,9 @@ HOST-SUFFIX,newhighlandvision.com,Proxy-Domain
 HOST-SUFFIX,newindianexpress.com,Proxy-Domain
 HOST-SUFFIX,newmitbbs.com,Proxy-Domain
 HOST-SUFFIX,news.ebc.net.tw,Proxy-Domain
+HOST-SUFFIX,news.livedoor.com,Proxy-Domain
 HOST-SUFFIX,news.mt.co.kr,Proxy-Domain
+HOST-SUFFIX,news.ntv.co.jp,Proxy-Domain
 HOST-SUFFIX,news.seehua.com,Proxy-Domain
 HOST-SUFFIX,news.tvbs.com.tw,Proxy-Domain
 HOST-SUFFIX,news.ycombinator.com,Proxy-Domain
@@ -2796,8 +2818,10 @@ HOST-SUFFIX,news1.kr,Proxy-Domain
 HOST-SUFFIX,news18.com,Proxy-Domain
 HOST-SUFFIX,newsancai.com,Proxy-Domain
 HOST-SUFFIX,newsblur.com,Proxy-Domain
+HOST-SUFFIX,newsdig.tbs.co.jp,Proxy-Domain
 HOST-SUFFIX,newshub.co.nz,Proxy-Domain
 HOST-SUFFIX,newsmax.com,Proxy-Domain
+HOST-SUFFIX,newspicks.com,Proxy-Domain
 HOST-SUFFIX,newstamago.com,Proxy-Domain
 HOST-SUFFIX,newstapa.org,Proxy-Domain
 HOST-SUFFIX,newstatesman.com,Proxy-Domain
@@ -2828,6 +2852,7 @@ HOST-SUFFIX,nic.cz.cc,Proxy-Domain
 HOST-SUFFIX,nic.gov,Proxy-Domain
 HOST-SUFFIX,nicoseiga.jp,Proxy-Domain
 HOST-SUFFIX,nicovideo.jp,Proxy-Domain
+HOST-SUFFIX,nifty.com,Proxy-Domain
 HOST-SUFFIX,nightswatch.top,Proxy-Domain
 HOST-SUFFIX,niihost.com,Proxy-Domain
 HOST-SUFFIX,nikke-en.com,Proxy-Domain
@@ -2837,6 +2862,7 @@ HOST-SUFFIX,nikke.hotcool.tw,Proxy-Domain
 HOST-SUFFIX,nikkei.com,Proxy-Domain
 HOST-SUFFIX,ninjaproxy.ninja,Proxy-Domain
 HOST-SUFFIX,nirsoft.net,Proxy-Domain
+HOST-SUFFIX,nishinippon.co.jp,Proxy-Domain
 HOST-SUFFIX,nitter.cc,Proxy-Domain
 HOST-SUFFIX,nitter.net,Proxy-Domain
 HOST-SUFFIX,niu.moe,Proxy-Domain
@@ -2918,6 +2944,7 @@ HOST-SUFFIX,ok.ru,Proxy-Domain
 HOST-SUFFIX,okayfreedom.com,Proxy-Domain
 HOST-SUFFIX,okcoin.com,Proxy-Domain
 HOST-SUFFIX,okex.com,Proxy-Domain
+HOST-SUFFIX,okinawatimes.co.jp,Proxy-Domain
 HOST-SUFFIX,okk.tw,Proxy-Domain
 HOST-SUFFIX,oklink.com,Proxy-Domain
 HOST-SUFFIX,okpool.me,Proxy-Domain
@@ -3086,6 +3113,7 @@ HOST-SUFFIX,pinterest.nz,Proxy-Domain
 HOST-SUFFIX,pinterest.ph,Proxy-Domain
 HOST-SUFFIX,pinterest.pt,Proxy-Domain
 HOST-SUFFIX,pinterest.se,Proxy-Domain
+HOST-SUFFIX,pinview.com.tw,Proxy-Domain
 HOST-SUFFIX,pixeldrain.com,Proxy-Domain
 HOST-SUFFIX,pixelqi.com,Proxy-Domain
 HOST-SUFFIX,pixiv.net,Proxy-Domain
@@ -3158,6 +3186,7 @@ HOST-SUFFIX,premproxy.com,Proxy-Domain
 HOST-SUFFIX,presentation.new,Proxy-Domain
 HOST-SUFFIX,presentationzen.com,Proxy-Domain
 HOST-SUFFIX,president.ir,Proxy-Domain
+HOST-SUFFIX,president.jp,Proxy-Domain
 HOST-SUFFIX,presidentlee.tw,Proxy-Domain
 HOST-SUFFIX,prestige-av.com,Proxy-Domain
 HOST-SUFFIX,primevideo.com,Proxy-Domain
@@ -3505,9 +3534,11 @@ HOST-SUFFIX,slickvpn.com,Proxy-Domain
 HOST-SUFFIX,slides.com,Proxy-Domain
 HOST-SUFFIX,slides.new,Proxy-Domain
 HOST-SUFFIX,slideshare.net,Proxy-Domain
+HOST-SUFFIX,slownews.com,Proxy-Domain
 HOST-SUFFIX,slutmoonbeam.com,Proxy-Domain
 HOST-SUFFIX,sm-miracle.com,Proxy-Domain
 HOST-SUFFIX,smartdnsproxy.com,Proxy-Domain
+HOST-SUFFIX,smartnews.com,Proxy-Domain
 HOST-SUFFIX,smartscreen.microsoft.com,Proxy-Domain
 HOST-SUFFIX,smh.com.au,Proxy-Domain
 HOST-SUFFIX,smn.news,Proxy-Domain
@@ -3698,6 +3729,7 @@ HOST-SUFFIX,taiwanhot.net,Proxy-Domain
 HOST-SUFFIX,taiwanjustice.net,Proxy-Domain
 HOST-SUFFIX,taiwanncf.org.tw,Proxy-Domain
 HOST-SUFFIX,taiwannews.com.tw,Proxy-Domain
+HOST-SUFFIX,taiwantimes.com.tw,Proxy-Domain
 HOST-SUFFIX,taiwantoday.tw,Proxy-Domain
 HOST-SUFFIX,taiwantt.org.tw,Proxy-Domain
 HOST-SUFFIX,talkatone.com,Proxy-Domain
@@ -3713,6 +3745,7 @@ HOST-SUFFIX,tapatalk.com,Proxy-Domain
 HOST-SUFFIX,taphip.com,Proxy-Domain
 HOST-SUFFIX,taptap.io,Proxy-Domain
 HOST-SUFFIX,tardigrade.io,Proxy-Domain
+HOST-SUFFIX,taronews.tw,Proxy-Domain
 HOST-SUFFIX,tarr.uspto.gov,Proxy-Domain
 HOST-SUFFIX,taup.net,Proxy-Domain
 HOST-SUFFIX,taweet.com,Proxy-Domain
@@ -3755,6 +3788,9 @@ HOST-SUFFIX,tfiflve.com,Proxy-Domain
 HOST-SUFFIX,tg-me.com,Proxy-Domain
 HOST-SUFFIX,tg.dev,Proxy-Domain
 HOST-SUFFIX,tgstat.com,Proxy-Domain
+HOST-SUFFIX,thaiexaminer.com,Proxy-Domain
+HOST-SUFFIX,thaipbsworld.com,Proxy-Domain
+HOST-SUFFIX,thaipublica.org,Proxy-Domain
 HOST-SUFFIX,the-sun.com,Proxy-Domain
 HOST-SUFFIX,theatlantic.com,Proxy-Domain
 HOST-SUFFIX,theatrum-belli.com,Proxy-Domain
@@ -3908,6 +3944,7 @@ HOST-SUFFIX,token.im,Proxy-Domain
 HOST-SUFFIX,token.safebrowsing.apple,Proxy-Domain
 HOST-SUFFIX,tokenlon.im,Proxy-Domain
 HOST-SUFFIX,tokenplus.app,Proxy-Domain
+HOST-SUFFIX,tokyo-np.co.jp,Proxy-Domain
 HOST-SUFFIX,tokyo-porn-tube.com,Proxy-Domain
 HOST-SUFFIX,tokyocn.com,Proxy-Domain
 HOST-SUFFIX,tomp3.cc,Proxy-Domain
@@ -4048,6 +4085,7 @@ HOST-SUFFIX,twt.tl,Proxy-Domain
 HOST-SUFFIX,twtkr.com,Proxy-Domain
 HOST-SUFFIX,twttr.com,Proxy-Domain
 HOST-SUFFIX,tx.me,Proxy-Domain
+HOST-SUFFIX,txbiz.tv-tokyo.co.jp,Proxy-Domain
 HOST-SUFFIX,tybio.com.tw,Proxy-Domain
 HOST-SUFFIX,tycool.com,Proxy-Domain
 HOST-SUFFIX,typepad.com,Proxy-Domain
@@ -4443,6 +4481,7 @@ HOST-SUFFIX,www.wan-press.org,Proxy-Domain
 HOST-SUFFIX,www.websnapr.com,Proxy-Domain
 HOST-SUFFIX,www.xicons.org,Proxy-Domain
 HOST-SUFFIX,www.zensur.freerk.com,Proxy-Domain
+HOST-SUFFIX,www3.nhk.or.jp,Proxy-Domain
 HOST-SUFFIX,wxw.cat,Proxy-Domain
 HOST-SUFFIX,wxw.moe,Proxy-Domain
 HOST-SUFFIX,x-art.com,Proxy-Domain
@@ -4552,6 +4591,7 @@ HOST-SUFFIX,ykkk.tech,Proxy-Domain
 HOST-SUFFIX,yobit.net,Proxy-Domain
 HOST-SUFFIX,yobt.tv,Proxy-Domain
 HOST-SUFFIX,yogichen.org,Proxy-Domain
+HOST-SUFFIX,yomiuri.co.jp,Proxy-Domain
 HOST-SUFFIX,you-get.org,Proxy-Domain
 HOST-SUFFIX,you.com,Proxy-Domain
 HOST-SUFFIX,youjizz.com,Proxy-Domain
